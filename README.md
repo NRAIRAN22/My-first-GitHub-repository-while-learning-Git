@@ -3,6 +3,13 @@
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey NRAIRAN22!
+# My First GitHub Repository 🌱
+Learning Git step by step
+
+Learning GitHub & coding basics 
+Beginner with a growth mindset
+Exploring tech one step at a time
+Noob but bulding my skills slowy, si parce
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
